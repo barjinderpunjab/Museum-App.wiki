@@ -1,6 +1,6 @@
-# Welcome to the Museum-App wiki!
 
-## Below you can read more about the technologies that are enabled in this application.
+
+## Below you can read about the technologies that are enabled in this application.
 
 We are focusing on how to easily navigate visitors not only with virtual reality but with other features as well such as using location sensing techniques used by mobile phone to identify visitors’ locations. With location sensor like beacon technology it automatically present relevant information when visitors are near the art pieces. However, this usage only contributes little to museum personalization. Purpose of our product is to maintain and increase museums relevance in today’s digital world.
 
