@@ -1,8 +1,8 @@
 ##   Persona 01 - Lionel Pinto
-_Type: School Student_
- _Gender: Male_
- _Age: 21 years_
- _Location: Italy_
+_- Type: School Student_
+ _- Gender: Male_
+ _- Age: 21 years_
+ _- Location: Italy_
 
 ### Short Bio 
 Being a college student of Physics, Lionel is often assigned to many assignments regarding science and experiments. He enjoys visiting science museums to gather information that will help him to his assignments, but also to expand his knowledge. He is a regular user of his mobile device, since he enjoys technology. Therefore he considers handful the use of a mobile device throughout the museum.
@@ -19,10 +19,10 @@ The use of a mobile device is necessary to explore the museum and enjoy the exhi
 
 
 ##  Persona 02- Robert Garrett
-_Type: School Student_
-_Gender: Male_
-_Age: 12 years_
-_Location: Dubai, UAE_
+_- Type: School Student_
+_- Gender: Male_
+_- Age: 12 years_
+_- Location: Dubai, UAE_
 
 ### Short Bio 
 A 6th grade student at Jebel Ali High School, Robert loves spending time with his friends. He often goes out on educational school trips to cultural village, historical places etc. He enjoys learning about new things and interacting with them. This time, he is going to science museum for the first time on a school visit to learn about astronomy and he is extremely excited about it.
