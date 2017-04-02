@@ -1,5 +1,5 @@
 Wireframes
 
-![Wireframe 1](https://drive.google.com/open?id=0B5whQ6tBekFTTDBCZ3pmS1Zlc2c)
+![Wireframe 1](http://mrsingh.pro/idmaster/wireframe%201.jpg)
 
-![Wireframe 2](https://drive.google.com/open?id=0B5whQ6tBekFTUXBQZk1FaG45cFE)
+![Wireframe 2](http://mrsingh.pro/idmaster/wireframe%202.jpg)
